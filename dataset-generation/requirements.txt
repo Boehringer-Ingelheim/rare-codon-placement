@@ -1,0 +1,9 @@
+# Python 3.12; versions from the environment the pipeline was run in
+--extra-index-url https://download.pytorch.org/whl/cu126
+numpy==2.0.1
+pandas==2.2.3
+pyarrow==21.0.0
+scipy==1.15.1
+biopython==1.81
+tqdm==4.67.1
+torch==2.7.1+cu126
