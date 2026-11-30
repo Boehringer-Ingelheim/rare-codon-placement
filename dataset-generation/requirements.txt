@@ -6,4 +6,4 @@ pyarrow==21.0.0
 scipy==1.15.1
 biopython==1.81
 tqdm==4.67.1
-torch==2.7.1+cu126
+torch==2.12.1+cu126
